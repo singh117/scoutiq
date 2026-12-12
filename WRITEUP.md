@@ -3,10 +3,11 @@
 ## 1. Architecture & Design Decisions
 ScoutIQ uses a decoupled **MERN + Python AI Agent** architecture. The Express + MongoDB gateway handles REST validation (Zod), report persistence, and client-facing exports, while the dedicated FastAPI service runs LangGraph natively in Python—giving first-class access to `StateGraph`, `interrupt()`, `Command(resume=...)`, `Send` API, and Pydantic structured outputs without sacrificing MERN stack ergonomics.
 
-## 2. State Management
-Execution state is split cleanly by responsibility:
-- **LangGraph Checkpointer (`AgentState`)**: Owns live workflow state, `clarification_count`, `search_attempts`, `raw_postings`, and parallel `batch_results` (merged deterministically via a `batch_index`-keyed reducer `merge_batch_results` so parallel `Send` branches never double-count or overwrite each other).
-- **MongoDB (`ResearchReport`)**: Stores session metadata, execution trace events, and the final validated `MarketBrief` for fast dashboard queries and exports. A single UUID `threadId` links both stores across pauses and resumes.
+## 2. State Management & Long-Term Memory
+Execution state and cross-run memory are cleanly separated:
+- **LangGraph Checkpointer (`AgentState`)**: Owns single-thread workflow state, `clarification_count`, `search_attempts`, `raw_postings`, and parallel `batch_results` (merged deterministically via a `batch_index`-keyed reducer `merge_batch_results`).
+- **LangGraph Store (`SqliteStore(BaseStore)`)**: Implements persistent cross-run memory (`put`, `get`, `search`, `delete`) in SQLite (WAL mode) under isolated namespaces `("scoutiq", "v1", "users", user_id, "roles"|"preferences"|"skills")`. `intake_request` retrieves relevant past roles/skills, `create_search_plan` applies stored preferences only when unspecified (explicit requests always override), and `finalize_report` persists compact summaries (never raw postings or secrets).
+- **MongoDB (`ResearchReport`)**: Stores session metadata, execution trace events, and the final validated `MarketBrief` for fast dashboard queries and exports, linked via UUID `threadId`.
 
 ## 3. Human-in-the-Loop Approach
 When `assess_clarity` detects an ambiguous request (e.g., `"Engineer, Texas"`), `clarify_request` invokes LangGraph `interrupt()` with 1–3 targeted questions. The graph checkpoints and returns `waiting_clarification` to the UI. When the user submits answers, Express forwards them to FastAPI, which resumes the exact `thread_id` via `Command(resume={"answers": ...})`. Clarity is re-evaluated without restarting the graph, and `max_clarification_rounds` prevents infinite loops. An optional second `interrupt()` (`approve_search_plan`) lets recruiters review/edit the `SearchPlan` before querying Adzuna.

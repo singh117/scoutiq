@@ -4,8 +4,9 @@ import express from "express";
 import mongoose from "mongoose";
 import { env } from "./config/env.js";
 import { errorHandler } from "./middleware/errorHandler.js";
-import { redactedRequestLogger, securityHeaders } from "./middleware/security.js";
+import { redactedRequestLogger, resolveServerUserId, securityHeaders } from "./middleware/security.js";
 import researchRoutes from "./routes/researchRoutes.js";
+import { agentClient } from "./services/agentClient.js";
 
 export function createApp() {
   const app = express();
@@ -48,6 +49,25 @@ export function createApp() {
   });
 
   app.use("/api/research", researchRoutes);
+
+  app.get("/api/memory", async (req, res, next) => {
+    try {
+      const userId = resolveServerUserId(req, res);
+      res.json(await agentClient.getMemories(userId));
+    } catch (err) {
+      next(err);
+    }
+  });
+
+  app.delete("/api/memory", async (req, res, next) => {
+    try {
+      const userId = resolveServerUserId(req, res);
+      res.json(await agentClient.clearMemories(userId));
+    } catch (err) {
+      next(err);
+    }
+  });
+
   app.use(errorHandler);
 
   return app;

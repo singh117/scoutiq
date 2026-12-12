@@ -11,6 +11,7 @@ const http = axios.create({
 
 export interface AgentStartPayload {
   thread_id?: string;
+  user_id?: string;
   original_request: string;
   role?: string;
   location?: string;
@@ -51,6 +52,20 @@ export const agentClient = {
 
   async getStatus(threadId: string): Promise<AgentResponse> {
     const { data } = await http.get<AgentResponse>(`/internal/research/${threadId}/status`);
+    return data;
+  },
+
+  async getMemories(userId?: string): Promise<Record<string, unknown>> {
+    const { data } = await http.get<Record<string, unknown>>("/internal/research/memory", {
+      params: userId ? { user_id: userId } : undefined,
+    });
+    return data;
+  },
+
+  async clearMemories(userId?: string): Promise<{ deleted: number }> {
+    const { data } = await http.delete<{ deleted: number }>("/internal/research/memory", {
+      params: userId ? { user_id: userId } : undefined,
+    });
     return data;
   },
 };

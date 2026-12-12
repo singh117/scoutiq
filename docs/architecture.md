@@ -10,3 +10,9 @@
 - **Optional Plan Approval**: `create_search_plan` -> conditional `route_after_plan` -> `approve_search_plan` (optional second `interrupt()`).
 - **Search & Broadening Loop**: `select_and_call_jobs_tool` -> `deduplicate_postings` -> `filter_relevant_postings` -> `evaluate_posting_count` -> conditional `route_after_evaluation` -> up to 2 `broaden_search` retries (Retry 1: title variants; Retry 2: date range).
 - **Analysis & Reporting**: `Send("analyse_batch", ...)` -> `merge_analysis` -> `calculate_statistics` -> `generate_market_brief` -> `validate_evidence` -> `finalize_report`.
+
+## Checkpointer vs. LangGraph Store
+- **Checkpointer**: Owns single-thread execution snapshots and HITL `interrupt()` / `Command(resume=...)` state.
+- **LangGraph Store (`agent/app/graph/store.py`, `agent/app/services/memory.py`)**: Persistent `SqliteStore(BaseStore)` implementing `put()`, `get()`, `search()`, `delete()`, and `list_namespaces()` across runs.
+- **Namespace Isolation**: Every record is stored under `("scoutiq", "v1", "users", user_id, category)` where `category` is `roles`, `preferences`, or `skills`. Separate users cannot read or delete each other's memories.
+- **Retrieval & Update Flow**: `intake_request` retrieves compact memory context; `create_search_plan` treats stored preferences as advisory fallbacks (explicit request fields always override); `finalize_report` writes deduplicated summaries on completed runs with retention and per-namespace item caps.

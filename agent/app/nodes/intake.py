@@ -2,6 +2,7 @@
 
 from typing import Any
 from langchain_core.messages import HumanMessage, SystemMessage
+from langgraph.store.base import BaseStore
 from langgraph.types import interrupt
 
 from app.config import get_settings
@@ -9,21 +10,35 @@ from app.graph.state import AgentState
 from app.prompts.templates import CLARITY_SYSTEM_PROMPT
 from app.schemas.models import ClarityAssessment
 from app.services.llm import get_chat_model
+from app.services.memory import retrieve_user_memory
 from app.utils.logging import get_logger, make_event
 
 logger = get_logger(__name__)
 
 
-async def intake_request(state: AgentState) -> dict[str, Any]:
-    """Initialize state defaults and record the initial intake event."""
+async def intake_request(state: AgentState, *, store: BaseStore) -> dict[str, Any]:
+    """Initialize state defaults, retrieve isolated cross-run memory, and record intake."""
     request_text = (state.get("original_request") or "").strip()
+    memory_context = retrieve_user_memory(
+        store,
+        state.get("user_id"),
+        request_text,
+        role=state.get("role"),
+        location=state.get("location"),
+    )
+    mem_count = len(memory_context.get("past_roles") or []) + (1 if memory_context.get("preferences") else 0)
     return {
         "original_request": request_text,
+        "memory_context": memory_context,
         "clarification_count": state.get("clarification_count", 0),
         "search_attempts": state.get("search_attempts", 0),
         "status": "assessing_clarity",
         "execution_events": [
-            make_event("understanding_request", "Received hiring intelligence request", {"request": request_text})
+            make_event(
+                "understanding_request",
+                "Received hiring intelligence request",
+                {"request": request_text, "memory_hits": mem_count},
+            )
         ],
     }
 

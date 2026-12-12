@@ -10,6 +10,7 @@ from pydantic import BaseModel, Field
 from app.config import get_settings
 from app.graph.workflow import build_scoutiq_graph
 from app.schemas.models import HiringRequest
+from app.services.memory import clear_user_memories, list_user_memories
 from app.utils.logging import get_logger
 
 logger = get_logger(__name__)
@@ -84,6 +85,7 @@ async def start_research(payload: StartResearchRequest) -> dict[str, Any]:
     config = {"configurable": {"thread_id": thread_id}}
     initial_state: dict[str, Any] = {
         "thread_id": thread_id,
+        "user_id": payload.user_id,
         "original_request": payload.original_request,
         "role": payload.role,
         "location": payload.location,
@@ -155,3 +157,18 @@ async def get_research_status(thread_id: str) -> dict[str, Any]:
         raise HTTPException(status_code=404, detail=f"Thread '{thread_id}' not found.")
     interrupt_payload = _extract_interrupt_payload(snapshot)
     return _format_response(thread_id, snapshot.values or {}, interrupt_payload)
+
+
+@router.get("/memory")
+async def get_memories(user_id: Optional[str] = None) -> dict[str, Any]:
+    """Inspect stored LangGraph Store memories for a specific user namespace."""
+    graph = get_graph()
+    return list_user_memories(getattr(graph, "store", None), user_id)
+
+
+@router.delete("/memory")
+async def delete_memories(user_id: Optional[str] = None) -> dict[str, Any]:
+    """Clear stored LangGraph Store memories for a specific user namespace."""
+    graph = get_graph()
+    deleted = clear_user_memories(getattr(graph, "store", None), user_id)
+    return {"deleted": deleted}

@@ -2,6 +2,7 @@
 
 from typing import Any
 from langchain_core.messages import HumanMessage, SystemMessage
+from langgraph.store.base import BaseStore
 from langgraph.types import interrupt
 
 from app.config import get_settings
@@ -9,10 +10,11 @@ from app.graph.state import AgentState
 from app.prompts.templates import SEARCH_PLAN_SYSTEM_PROMPT
 from app.schemas.models import SearchPlan
 from app.services.llm import get_chat_model
+from app.services.memory import retrieve_user_memory
 from app.utils.logging import make_event
 
 
-async def create_search_plan(state: AgentState) -> dict[str, Any]:
+async def create_search_plan(state: AgentState, *, store: BaseStore) -> dict[str, Any]:
     """Generate a structured SearchPlan from the clarified hiring request."""
     settings = get_settings()
     role = state.get("role") or state.get("original_request", "")
@@ -21,15 +23,33 @@ async def create_search_plan(state: AgentState) -> dict[str, Any]:
     seniority = state.get("seniority") or ""
     work_mode = state.get("work_mode") or ""
 
+    memory_ctx = state.get("memory_context") or retrieve_user_memory(
+        store, state.get("user_id"), state.get("original_request", ""), role=role, location=location
+    )
+    prefs = memory_ctx.get("preferences") or {}
+    # Explicit new request fields always override stored preferences
+    effective_seniority = seniority or str(prefs.get("seniority") or "")
+    effective_work_mode = work_mode or str(prefs.get("work_mode") or "")
+    known_skills = list(memory_ctx.get("role_skills") or [])[:6]
+    past_roles = [
+        f"{r.get('role')} ({r.get('location')})"
+        for r in (memory_ctx.get("past_roles") or [])[:3]
+        if r.get("role")
+    ]
+
     prompt = (
         f"Role: {role}\n"
         f"Location: {location}\n"
         f"Country Code: {country}\n"
-        f"Seniority: {seniority or 'Not specified'}\n"
-        f"Work Mode: {work_mode or 'Not specified'}\n"
-        f"Default Target Sample Size: {settings.default_target_postings}\n"
+        f"Seniority: {effective_seniority or 'Not specified'}\n"
+        f"Work Mode: {effective_work_mode or 'Not specified'}\n"
+        f"Default Target Sample Size: {prefs.get('target_sample_size') or settings.default_target_postings}\n"
         f"Min Relevant Threshold: {settings.min_relevant_postings}\n"
     )
+    if known_skills:
+        prompt += f"Previously observed relevant skills for this role (advisory only): {', '.join(known_skills)}\n"
+    if past_roles:
+        prompt += f"Related past research context (advisory only, never override current request): {', '.join(past_roles)}\n"
 
     llm = get_chat_model(temperature=0.0).with_structured_output(SearchPlan)
     plan: SearchPlan | None = await llm.ainvoke([

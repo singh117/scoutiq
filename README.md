@@ -20,6 +20,7 @@ Manual job-board research is slow and inconsistent, while naive single-prompt LL
 
 ## Key Features
 - **16-Node LangGraph `StateGraph`**: Explicit typed `AgentState`, custom reducers, conditional edges, and checkpointing (`MemorySaver` / `SqliteSaver`).
+- **Cross-Run Long-Term Memory (LangGraph Store)**: Persistent `SqliteStore(BaseStore)` (`put`/`get`/`search`/`delete`) storing user-isolated roles, approved hiring preferences, and observed role skills across `thread_id`s without ever overriding explicit new requests.
 - **Genuine Human-in-the-Loop (HITL)**: Uses LangGraph `interrupt()` and `Command(resume=...)` with a stable `thread_id` for clarification (`"Engineer, Texas"`) and optional search-plan approval.
 - **Real Tool Calling**: Adzuna Jobs API implemented as a LangChain `@tool` (`search_adzuna_jobs`) bound via `bind_tools()`, with Pydantic argument validation and bounded exponential-backoff transport retries.
 - **Bounded Search Broadening**: Automatically broadens title variants (Retry 1) and date range (Retry 2) if relevant postings fall below threshold—capped at 2 retries.
@@ -144,6 +145,8 @@ Services: Frontend (`http://localhost:5173`), Express (`http://localhost:5000`),
 | `POST` | `/api/research/:id/approve` | Approve/edit SearchPlan (`Command(resume=...)`) |
 | `GET` | `/api/research/:id/export/json` | Download validated JSON brief |
 | `GET` | `/api/research/:id/export/markdown` | Download rendered Markdown report |
+| `GET` | `/api/memory` | Inspect stored LangGraph Store memories for a `user_id` |
+| `DELETE` | `/api/memory` | Clear stored LangGraph Store memories for a `user_id` |
 
 ---
 
@@ -157,6 +160,13 @@ pytest -v
 cd server
 npm test
 ```
+
+---
+
+## Checkpointer vs. LangGraph Store (Long-Term Memory)
+- **Checkpointer (`MemorySaver`)**: Scoped to a single `thread_id` for workflow state and HITL `interrupt()` / `Command(resume=...)`.
+- **LangGraph Store (`SqliteStore(BaseStore)`)**: Persistent SQLite-backed store (`./data/store.sqlite` or `/app/data/store.sqlite` on a Railway volume) scoped by versioned user namespaces `("scoutiq", "v1", "users", <user_id>, <category>)` (`roles`, `preferences`, `skills`).
+- **Flow**: `intake_request` retrieves relevant past research and preferences; `create_search_plan` uses them as non-overriding advisory context (explicit request fields always win); `finalize_report` persists compact summaries (no raw job postings or secrets) with 90-day retention and item caps.
 
 ---
 

@@ -3,10 +3,12 @@
 from typing import Any, Literal, Union
 from langgraph.checkpoint.memory import MemorySaver
 from langgraph.graph import END, START, StateGraph
+from langgraph.store.base import BaseStore
 from langgraph.types import Send
 
 from app.config import get_settings
 from app.graph.state import AgentState
+from app.graph.store import create_store
 from app.nodes.analysis import analyse_batch, calculate_statistics, merge_analysis
 from app.nodes.intake import assess_clarity, clarify_request, intake_request
 from app.nodes.planning import approve_search_plan, create_search_plan
@@ -90,7 +92,7 @@ def create_checkpointer() -> Any:
     return MemorySaver()
 
 
-def build_scoutiq_graph(checkpointer: Any | None = None):
+def build_scoutiq_graph(checkpointer: Any | None = None, store: BaseStore | None = None):
     """Build and compile the complete 16-node ScoutIQ StateGraph."""
     builder = StateGraph(AgentState)
 
@@ -162,4 +164,5 @@ def build_scoutiq_graph(checkpointer: Any | None = None):
     builder.add_edge("finalize_report", END)
 
     cp = checkpointer if checkpointer is not None else create_checkpointer()
-    return builder.compile(checkpointer=cp)
+    st = store if store is not None else create_store()
+    return builder.compile(checkpointer=cp, store=st)

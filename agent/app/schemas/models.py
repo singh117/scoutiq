@@ -13,6 +13,7 @@ class HiringRequest(BaseModel):
     """Normalized representation of the user's hiring intelligence request."""
 
     original_request: str = Field(..., min_length=2, description="Raw natural language hiring query")
+    user_id: Optional[str] = Field(default=None, description="Optional user/workspace ID for isolated long-term memory")
     role: Optional[str] = Field(default=None, description="Target job role or title")
     location: Optional[str] = Field(default=None, description="Target city, state, or region")
     country: Optional[str] = Field(default=None, description="ISO 3166-1 alpha-2 country code (e.g., in, us, gb)")

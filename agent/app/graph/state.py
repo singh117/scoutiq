@@ -63,6 +63,7 @@ class AgentState(TypedDict, total=False):
 
     # Identity & Request
     thread_id: str
+    user_id: Optional[str]
     original_request: str
     role: Optional[str]
     location: Optional[str]
@@ -70,6 +71,7 @@ class AgentState(TypedDict, total=False):
     seniority: Optional[str]
     work_mode: Optional[str]
     currency: Optional[str]
+    memory_context: dict[str, Any]
 
     # Clarity & HITL
     is_clear: bool

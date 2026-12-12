@@ -35,6 +35,10 @@ class Settings(BaseSettings):
     internal_service_secret: str = ""
     checkpointer_backend: Literal["memory", "sqlite"] = "memory"
     checkpointer_sqlite_path: str = "./data/checkpoints.sqlite"
+    store_backend: Literal["sqlite", "memory"] = "sqlite"
+    store_sqlite_path: str = "./data/store.sqlite"
+    store_retention_days: int = 90
+    store_max_items_per_namespace: int = 100
     require_plan_approval: bool = False
 
     # Search & Analysis thresholds

@@ -3,6 +3,7 @@
 import json
 from typing import Any
 from langchain_core.messages import HumanMessage, SystemMessage
+from langgraph.store.base import BaseStore
 
 from app.graph.state import AgentState
 from app.prompts.templates import MARKET_BRIEF_SYSTEM_PROMPT
@@ -19,6 +20,7 @@ from app.schemas.models import (
 from app.services.confidence import compute_hiring_outlook, compute_overall_confidence
 from app.services.formatter import format_market_brief_markdown
 from app.services.llm import get_chat_model
+from app.services.memory import save_research_memory
 from app.utils.logging import get_logger, make_event
 
 logger = get_logger(__name__)
@@ -224,16 +226,22 @@ async def validate_evidence(state: AgentState) -> dict[str, Any]:
     }
 
 
-async def finalize_report(state: AgentState) -> dict[str, Any]:
-    """Render Markdown from the validated MarketBrief object and mark graph complete."""
+async def finalize_report(state: AgentState, *, store: BaseStore) -> dict[str, Any]:
+    """Render Markdown from the validated MarketBrief object, save cross-run memory, and mark complete."""
     brief = MarketBrief(**(state.get("final_brief") or {}))
     brief.markdown_report = format_market_brief_markdown(brief)
     final_status = "insufficient_data" if brief.status == "insufficient_data" else "completed"
+    brief_dict = brief.model_dump()
+    saved_count = save_research_memory(store, state.get("user_id"), brief_dict, state)
 
     return {
-        "final_brief": brief.model_dump(),
+        "final_brief": brief_dict,
         "status": final_status,
         "execution_events": [
-            make_event("completed", f"Report finalized with status '{final_status}'.")
+            make_event(
+                "completed",
+                f"Report finalized with status '{final_status}'.",
+                {"memory_records_saved": saved_count},
+            )
         ],
     }

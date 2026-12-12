@@ -3,6 +3,7 @@ import type { NextFunction, Request, Response } from "express";
 import mongoose from "mongoose";
 import { z } from "zod";
 import { AppError } from "../middleware/errorHandler.js";
+import { resolveServerUserId } from "../middleware/security.js";
 import { ResearchReport, type IResearchReport } from "../models/ResearchReport.js";
 import { agentClient, type AgentResponse, type AgentStartPayload } from "../services/agentClient.js";
 
@@ -77,7 +78,8 @@ export async function createResearch(req: Request, res: Response, next: NextFunc
       status: "started",
     });
 
-    await executeAgentStart(doc, { thread_id: threadId, ...parsed });
+    const userId = resolveServerUserId(req, res);
+    await executeAgentStart(doc, { thread_id: threadId, user_id: userId, ...parsed });
 
     res.status(201).json(doc);
   } catch (err) {
@@ -212,8 +214,10 @@ export async function rerunResearch(req: Request, res: Response, next: NextFunct
       status: "started",
     });
 
+    const userId = resolveServerUserId(req, res);
     await executeAgentStart(doc, {
       thread_id: threadId,
+      user_id: userId,
       original_request: source.originalRequest,
       role: source.role,
       location: source.location,
