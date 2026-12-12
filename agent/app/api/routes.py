@@ -1,17 +1,32 @@
 """FastAPI routes for executing and resuming the ScoutIQ LangGraph agent."""
 
+import hmac
 import uuid
 from typing import Any, Optional
-from fastapi import APIRouter, HTTPException
+from fastapi import APIRouter, Depends, Header, HTTPException
 from langgraph.types import Command
 from pydantic import BaseModel, Field
 
+from app.config import get_settings
 from app.graph.workflow import build_scoutiq_graph
 from app.schemas.models import HiringRequest
 from app.utils.logging import get_logger
 
 logger = get_logger(__name__)
-router = APIRouter(prefix="/internal/research", tags=["agent"])
+
+
+def verify_internal_secret(x_internal_secret: Optional[str] = Header(default=None)) -> None:
+    """Verify shared internal service secret when configured."""
+    expected = get_settings().internal_service_secret
+    if expected and not hmac.compare_digest(x_internal_secret or "", expected):
+        raise HTTPException(status_code=401, detail="Unauthorized internal service request")
+
+
+router = APIRouter(
+    prefix="/internal/research",
+    tags=["agent"],
+    dependencies=[Depends(verify_internal_secret)],
+)
 
 # Singleton compiled graph with shared checkpointer for session continuity
 _graph = build_scoutiq_graph()

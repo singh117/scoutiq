@@ -4,6 +4,9 @@ import { env } from "../config/env.js";
 const http = axios.create({
   baseURL: env.agentServiceUrl,
   timeout: 120000,
+  headers: env.internalServiceSecret
+    ? { "x-internal-secret": env.internalServiceSecret }
+    : undefined,
 });
 
 export interface AgentStartPayload {

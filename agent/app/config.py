@@ -32,6 +32,7 @@ class Settings(BaseSettings):
     agent_host: str = "0.0.0.0"
     agent_port: int = 8000
     agent_log_level: str = "INFO"
+    internal_service_secret: str = ""
     checkpointer_backend: Literal["memory", "sqlite"] = "memory"
     checkpointer_sqlite_path: str = "./data/checkpoints.sqlite"
     require_plan_approval: bool = False

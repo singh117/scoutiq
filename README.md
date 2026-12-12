@@ -1,5 +1,7 @@
 # ScoutIQ — AI Talent Market Intelligence Agent
 
+**Live Application:** https://scoutiq-client-production.up.railway.app
+
 ScoutIQ is a human-in-the-loop AI agent that converts a natural-language hiring request into an **evidence-backed Talent Market Intelligence Report** using real job postings from the Adzuna Jobs API. Every numerical claim, salary percentile, employer count, and skill frequency is traceable to real job data—never fabricated.
 
 ---
