@@ -8,6 +8,26 @@ const api = axios.create({
   timeout: 120000,
 });
 
+api.interceptors.response.use(
+  (response) => response,
+  (error) => {
+    if (axios.isAxiosError(error)) {
+      const serverMsg =
+        (error.response?.data as { error?: { message?: string }; message?: string } | undefined)?.error?.message ||
+        (error.response?.data as { message?: string } | undefined)?.message;
+      const status = error.response?.status;
+      if (serverMsg) {
+        return Promise.reject(new Error(status ? `HTTP ${status}: ${serverMsg}` : serverMsg));
+      }
+      if (!error.response) {
+        const target = error.config?.url ? `${API_BASE}${error.config.url}` : API_BASE;
+        return Promise.reject(new Error(`Unable to reach API (${target}): ${error.message}`));
+      }
+    }
+    return Promise.reject(error);
+  }
+);
+
 export const researchApi = {
   async list(params?: { q?: string; status?: string; saved?: boolean }): Promise<{ items: ResearchSession[]; total: number }> {
     const query: Record<string, string> = {};
