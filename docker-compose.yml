@@ -1,0 +1,69 @@
+services:
+  mongodb:
+    image: mongo:7
+    container_name: scoutiq-mongodb
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--eval", "db.adminCommand('ping')"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  agent:
+    build:
+      context: ./agent
+    container_name: scoutiq-agent
+    env_file:
+      - .env
+    environment:
+      - AGENT_HOST=0.0.0.0
+      - AGENT_PORT=8000
+    ports:
+      - "8000:8000"
+    volumes:
+      - agent_data:/app/data
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health', timeout=3)"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+
+  server:
+    build:
+      context: ./server
+    container_name: scoutiq-server
+    env_file:
+      - .env
+    environment:
+      - PORT=5000
+      - MONGODB_URI=mongodb://mongodb:27017/scoutiq
+      - AGENT_SERVICE_URL=http://agent:8000
+      - CORS_ORIGIN=http://localhost:5173
+    ports:
+      - "5000:5000"
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://localhost:5000/api/health').then(r=>{if(!r.ok)process.exit(1)})"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+    depends_on:
+      mongodb:
+        condition: service_healthy
+      agent:
+        condition: service_started
+
+  client:
+    build:
+      context: ./client
+    container_name: scoutiq-client
+    ports:
+      - "5173:80"
+    depends_on:
+      - server
+
+volumes:
+  mongo_data:
+  agent_data:

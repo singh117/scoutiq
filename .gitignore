@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Build outputs
+dist/
+build/
+*.tsbuildinfo
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Logs & OS
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Test & Coverage
+coverage/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local DB / Checkpoints
+*.sqlite
+*.db
+data/
+
+# Confidential assessment files
+*assessment*.pdf
+*.pdf
+
+docs/internal/

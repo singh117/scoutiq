@@ -1,0 +1,27 @@
+﻿{
+    "thread_id":  "b1d2ba91-22c1-46a8-8bbd-89bc55065442",
+    "questions_asked":  [
+
+                        ],
+    "answers_received":  [
+
+                         ],
+    "search_attempts":  1,
+    "search_queries_executed":  [
+                                    "Data Analyst"
+                                ],
+    "api_reported_total":  212,
+    "retrieved_postings":  50,
+    "unique_postings":  49,
+    "postings_analysed":  49,
+    "assumptions":  [
+                        "Salary midpoints computed as (salary_min + salary_max) / 2 when both bounds are provided; otherwise single bound is used."
+                    ],
+    "limitations":  [
+                        "Job postings measure employer hiring demand and do not directly measure candidate supply."
+                    ],
+    "data_quality_warnings":  [
+
+                              ],
+    "generated_at":  "2026-12-12T09:23:54.972198Z"
+}

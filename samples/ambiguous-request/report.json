@@ -1,0 +1,502 @@
+﻿{
+    "status":  "completed",
+    "role":  "Senior Backend Software Engineer",
+    "location":  "Austin, TX",
+    "country":  "us",
+    "summary":  "The Austin, TX market for Senior Backend Software Engineers shows low demand with 8 unique relevant postings and a high top-3 employer concentration of 62.5%. Compensation is fully disclosed at 100.0% with a median salary of USD 170,140.83.",
+    "overall_confidence":  "Low",
+    "confidence_reasoning":  "Limited evidence (8 relevant postings, 100.0% salary disclosure); treat directional findings with caution.",
+    "insights":  [
+                     {
+                         "title":  "Employer Concentration and Market Share",
+                         "finding":  "The market features 8 unique relevant postings with a top-3 employer concentration of 62.5%, led by Charles Schwab and Coinbase (2 postings each).",
+                         "confidence":  "High",
+                         "supporting_posting_count":  8,
+                         "evidence_references":  [
+                                                     "Charles Schwab",
+                                                     "Coinbase",
+                                                     "Self Financial",
+                                                     "RealWork Jobs",
+                                                     "RealWork Labs, Inc.",
+                                                     "Procore Technologies"
+                                                 ],
+                         "caveat":  null
+                     },
+                     {
+                         "title":  "Salary Distribution and Disclosure",
+                         "finding":  "Salary disclosure is 100.0% across all 8 relevant postings, with a median salary of USD 170,140.83 and an IQR range of USD 152,378 to 196,071.",
+                         "confidence":  "High",
+                         "supporting_posting_count":  8,
+                         "evidence_references":  [
+                                                     "5991299887",
+                                                     "5989786559",
+                                                     "5997015107",
+                                                     "5952734098",
+                                                     "5952420224",
+                                                     "5945418842",
+                                                     "5955884322",
+                                                     "5938103408"
+                                                 ],
+                         "caveat":  null
+                     },
+                     {
+                         "title":  "Top Technical Skills Demand",
+                         "finding":  "Backend is the leading technical skill appearing in 3.0 postings (37.5%), followed by Crypto and Java at 2.0 postings (25.0%) each.",
+                         "confidence":  "High",
+                         "supporting_posting_count":  3,
+                         "evidence_references":  [
+                                                     "5989786559",
+                                                     "5991299887",
+                                                     "5997015107",
+                                                     "5938103408",
+                                                     "5955884322"
+                                                 ],
+                         "caveat":  null
+                     }
+                 ],
+    "recommendations":  {
+                            "suggested_job_title":  "Austin, TX Senior Backend Software Engineer Talent Market Brief",
+                            "recommended_salary_band":  "USD 152,378 - 196,071 (Median: USD 170,141)",
+                            "salary_band_supported":  true,
+                            "top_skills_to_highlight":  [
+                                                            "Backend",
+                                                            "Crypto",
+                                                            "Java",
+                                                            "Backend development",
+                                                            "Fastify",
+                                                            "Go"
+                                                        ],
+                            "rationale":  "Based on the concentrated market structure and 100% salary transparency, targeting top employers like Charles Schwab and Coinbase while aligning qualifications with Backend and Java skills will maximize competitiveness."
+                        },
+    "hiring_outlook":  {
+                           "label":  "Hard to fill",
+                           "reason":  "Niche or concentrated market (8 relevant postings, top-3 employer share 62.5%, salary disclosure 100.0%).",
+                           "demand_score":  0.17,
+                           "limitation_disclosure":  "Job postings measure employer hiring demand and do not directly measure candidate supply."
+                       },
+    "salary_statistics":  {
+                              "currency":  "USD",
+                              "mixed_currencies_detected":  false,
+                              "currencies_seen":  [
+                                                      "USD"
+                                                  ],
+                              "total_postings":  8,
+                              "postings_with_salary":  8,
+                              "employer_disclosed_count":  2,
+                              "provider_estimated_count":  6,
+                              "disclosure_rate_pct":  100,
+                              "median":  170140.83,
+                              "p25":  152378.39,
+                              "p75":  196071.3,
+                              "min_salary":  98066.08,
+                              "max_salary":  240368.81,
+                              "iqr_range":  "USD 152,378 - 196,071",
+                              "hourly_converted_count":  0,
+                              "normalization_notes":  [
+                                                          "Salary midpoints computed as (salary_min + salary_max) / 2 when both bounds are provided; otherwise single bound is used."
+                                                      ],
+                              "insufficient_evidence":  false,
+                              "supporting_posting_ids":  [
+                                                             "5991299887",
+                                                             "5989786559",
+                                                             "5997015107",
+                                                             "5952734098",
+                                                             "5952420224",
+                                                             "5945418842",
+                                                             "5955884322",
+                                                             "5938103408"
+                                                         ]
+                          },
+    "skill_statistics":  {
+                             "total_postings_analysed":  8,
+                             "top_technical_skills":  [
+                                                          {
+                                                              "skill":  "Backend",
+                                                              "category":  "technical",
+                                                              "count":  3,
+                                                              "percentage":  37.5,
+                                                              "supporting_posting_ids":  [
+                                                                                             "5989786559",
+                                                                                             "5991299887",
+                                                                                             "5997015107"
+                                                                                         ]
+                                                          },
+                                                          {
+                                                              "skill":  "Crypto",
+                                                              "category":  "technical",
+                                                              "count":  2,
+                                                              "percentage":  25,
+                                                              "supporting_posting_ids":  [
+                                                                                             "5938103408",
+                                                                                             "5955884322"
+                                                                                         ]
+                                                          },
+                                                          {
+                                                              "skill":  "Java",
+                                                              "category":  "technical",
+                                                              "count":  2,
+                                                              "percentage":  25,
+                                                              "supporting_posting_ids":  [
+                                                                                             "5989786559",
+                                                                                             "5991299887"
+                                                                                         ]
+                                                          },
+                                                          {
+                                                              "skill":  "Backend development",
+                                                              "category":  "technical",
+                                                              "count":  1,
+                                                              "percentage":  12.5,
+                                                              "supporting_posting_ids":  [
+                                                                                             "5952734098"
+                                                                                         ]
+                                                          },
+                                                          {
+                                                              "skill":  "Fastify",
+                                                              "category":  "technical",
+                                                              "count":  1,
+                                                              "percentage":  12.5,
+                                                              "supporting_posting_ids":  [
+                                                                                             "5952734098"
+                                                                                         ]
+                                                          },
+                                                          {
+                                                              "skill":  "Go",
+                                                              "category":  "technical",
+                                                              "count":  1,
+                                                              "percentage":  12.5,
+                                                              "supporting_posting_ids":  [
+                                                                                             "5945418842"
+                                                                                         ]
+                                                          },
+                                                          {
+                                                              "skill":  "Golang",
+                                                              "category":  "technical",
+                                                              "count":  1,
+                                                              "percentage":  12.5,
+                                                              "supporting_posting_ids":  [
+                                                                                             "5945418842"
+                                                                                         ]
+                                                          },
+                                                          {
+                                                              "skill":  "Microservice",
+                                                              "category":  "technical",
+                                                              "count":  1,
+                                                              "percentage":  12.5,
+                                                              "supporting_posting_ids":  [
+                                                                                             "5945418842"
+                                                                                         ]
+                                                          },
+                                                          {
+                                                              "skill":  "MongoDB",
+                                                              "category":  "technical",
+                                                              "count":  1,
+                                                              "percentage":  12.5,
+                                                              "supporting_posting_ids":  [
+                                                                                             "5952734098"
+                                                                                         ]
+                                                          },
+                                                          {
+                                                              "skill":  "ORMs",
+                                                              "category":  "technical",
+                                                              "count":  1,
+                                                              "percentage":  12.5,
+                                                              "supporting_posting_ids":  [
+                                                                                             "5952734098"
+                                                                                         ]
+                                                          },
+                                                          {
+                                                              "skill":  "PostgreSQL",
+                                                              "category":  "technical",
+                                                              "count":  1,
+                                                              "percentage":  12.5,
+                                                              "supporting_posting_ids":  [
+                                                                                             "5945418842"
+                                                                                         ]
+                                                          },
+                                                          {
+                                                              "skill":  "REST APIs",
+                                                              "category":  "technical",
+                                                              "count":  1,
+                                                              "percentage":  12.5,
+                                                              "supporting_posting_ids":  [
+                                                                                             "5952734098"
+                                                                                         ]
+                                                          }
+                                                      ],
+                             "top_soft_skills":  [
+                                                     {
+                                                         "skill":  "Challenge The Status Quo",
+                                                         "category":  "soft",
+                                                         "count":  2,
+                                                         "percentage":  25,
+                                                         "supporting_posting_ids":  [
+                                                                                        "5989786559",
+                                                                                        "5991299887"
+                                                                                    ]
+                                                     },
+                                                     {
+                                                         "skill":  "Creative Problem Solving",
+                                                         "category":  "soft",
+                                                         "count":  2,
+                                                         "percentage":  25,
+                                                         "supporting_posting_ids":  [
+                                                                                        "5989786559",
+                                                                                        "5991299887"
+                                                                                    ]
+                                                     },
+                                                     {
+                                                         "skill":  "Innovative Thought",
+                                                         "category":  "soft",
+                                                         "count":  2,
+                                                         "percentage":  25,
+                                                         "supporting_posting_ids":  [
+                                                                                        "5989786559",
+                                                                                        "5991299887"
+                                                                                    ]
+                                                     },
+                                                     {
+                                                         "skill":  "Accountability",
+                                                         "category":  "soft",
+                                                         "count":  1,
+                                                         "percentage":  12.5,
+                                                         "supporting_posting_ids":  [
+                                                                                        "5952734098"
+                                                                                    ]
+                                                     },
+                                                     {
+                                                         "skill":  "Communicator",
+                                                         "category":  "soft",
+                                                         "count":  1,
+                                                         "percentage":  12.5,
+                                                         "supporting_posting_ids":  [
+                                                                                        "5952734098"
+                                                                                    ]
+                                                     },
+                                                     {
+                                                         "skill":  "Find Solutions",
+                                                         "category":  "soft",
+                                                         "count":  1,
+                                                         "percentage":  12.5,
+                                                         "supporting_posting_ids":  [
+                                                                                        "5997015107"
+                                                                                    ]
+                                                     },
+                                                     {
+                                                         "skill":  "Passion",
+                                                         "category":  "soft",
+                                                         "count":  1,
+                                                         "percentage":  12.5,
+                                                         "supporting_posting_ids":  [
+                                                                                        "5997015107"
+                                                                                    ]
+                                                     },
+                                                     {
+                                                         "skill":  "Problem-Solvers",
+                                                         "category":  "soft",
+                                                         "count":  1,
+                                                         "percentage":  12.5,
+                                                         "supporting_posting_ids":  [
+                                                                                        "5952420224"
+                                                                                    ]
+                                                     },
+                                                     {
+                                                         "skill":  "Tackle Challenges",
+                                                         "category":  "soft",
+                                                         "count":  1,
+                                                         "percentage":  12.5,
+                                                         "supporting_posting_ids":  [
+                                                                                        "5997015107"
+                                                                                    ]
+                                                     }
+                                                 ]
+                         },
+    "employer_statistics":  {
+                                "api_reported_total":  9,
+                                "retrieved_postings":  15,
+                                "unique_postings":  8,
+                                "relevant_postings":  8,
+                                "recently_published_7d":  3,
+                                "top_employers":  [
+                                                      {
+                                                          "company":  "Charles Schwab",
+                                                          "count":  2,
+                                                          "share_pct":  25
+                                                      },
+                                                      {
+                                                          "company":  "Coinbase",
+                                                          "count":  2,
+                                                          "share_pct":  25
+                                                      },
+                                                      {
+                                                          "company":  "Self Financial",
+                                                          "count":  1,
+                                                          "share_pct":  12.5
+                                                      },
+                                                      {
+                                                          "company":  "RealWork Jobs",
+                                                          "count":  1,
+                                                          "share_pct":  12.5
+                                                      },
+                                                      {
+                                                          "company":  "RealWork Labs, Inc.",
+                                                          "count":  1,
+                                                          "share_pct":  12.5
+                                                      },
+                                                      {
+                                                          "company":  "Procore Technologies",
+                                                          "count":  1,
+                                                          "share_pct":  12.5
+                                                      }
+                                                  ],
+                                "employer_concentration_top3_pct":  62.5,
+                                "date_distribution":  [
+                                                          {
+                                                              "bucket":  "0-7 days",
+                                                              "count":  3
+                                                          },
+                                                          {
+                                                              "bucket":  "31+ days",
+                                                              "count":  5
+                                                          }
+                                                      ],
+                                "work_mode_distribution":  {
+                                                               "onsite":  2,
+                                                               "unspecified":  6
+                                                           }
+                            },
+    "run_notes":  {
+                      "thread_id":  "01197106-b606-47ea-96c3-ed03810b72b5",
+                      "questions_asked":  [
+                                              "What specific engineering discipline are you looking for (e.g., Software, Mechanical, Civil, Electrical)?",
+                                              "Which city or region in Texas would you like to focus on?",
+                                              "What level of seniority are you targeting (e.g., Junior, Senior, Lead)?"
+                                          ],
+                      "answers_received":  [
+                                               "Backend Software Engineer",
+                                               "Austin, TX",
+                                               "Senior"
+                                           ],
+                      "search_attempts":  3,
+                      "search_queries_executed":  [
+                                                      "Senior Backend Software Engineer",
+                                                      "Senior Backend Software Engineer",
+                                                      "Senior Backend Software Engineer"
+                                                  ],
+                      "api_reported_total":  9,
+                      "retrieved_postings":  15,
+                      "unique_postings":  8,
+                      "postings_analysed":  8,
+                      "assumptions":  [
+                                          "Retry 1: Expanded title variants to [\u0027Senior Backend Software Engineer Specialist\u0027, \u0027Associate Senior Backend Software Engineer\u0027, \u0027Senior Backend Software Engineer Lead\u0027] while preserving location and role.",
+                                          "Retry 2: Expanded lookback window from 30 to 60 days.",
+                                          "Salary midpoints computed as (salary_min + salary_max) / 2 when both bounds are provided; otherwise single bound is used."
+                                      ],
+                      "limitations":  [
+                                          "Search broadening exhausted after 3 attempts; proceeding with 8 relevant postings (below target threshold of 10).",
+                                          "Job postings measure employer hiring demand and do not directly measure candidate supply."
+                                      ],
+                      "data_quality_warnings":  [
+
+                                                ],
+                      "generated_at":  "2026-12-12T09:24:52.025920Z"
+                  },
+    "evidence_postings":  [
+                              {
+                                  "posting_id":  "5991299887",
+                                  "title":  "Senior Lead Software Engineer – Java/Backend",
+                                  "company":  "Charles Schwab",
+                                  "location":  "Bee Cave, Travis County",
+                                  "salary_min":  172781.66,
+                                  "salary_max":  172781.66,
+                                  "salary_is_predicted":  true,
+                                  "currency":  "USD",
+                                  "created_at":  "2026-12-05T11:11:52Z",
+                                  "canonical_url":  "https://www.adzuna.com/land/ad/5991299887?se=7Fyw3A328RGV7NYyFu2mQg\u0026utm_medium=api\u0026utm_source=56278892\u0026v=99B7704A9EDC575E3E070025EE5F6BB236B24D54"
+                              },
+                              {
+                                  "posting_id":  "5989786559",
+                                  "title":  "Senior Lead Software Engineer - Java/Backend",
+                                  "company":  "Charles Schwab",
+                                  "location":  "Tarrytown, Travis County",
+                                  "salary_min":  186905.98,
+                                  "salary_max":  186905.98,
+                                  "salary_is_predicted":  true,
+                                  "currency":  "USD",
+                                  "created_at":  "2026-12-04T11:40:21Z",
+                                  "canonical_url":  "https://www.adzuna.com/details/5989786559?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "5997015107",
+                                  "title":  "Backend Software Engineer",
+                                  "company":  "Self Financial",
+                                  "location":  "Austin, Travis County",
+                                  "salary_min":  155000,
+                                  "salary_max":  180000,
+                                  "salary_is_predicted":  false,
+                                  "currency":  "USD",
+                                  "created_at":  "2026-12-10T01:17:09Z",
+                                  "canonical_url":  "https://www.adzuna.com/details/5997015107?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "5952734098",
+                                  "title":  "Senior Backend Software Engineer",
+                                  "company":  "RealWork Jobs",
+                                  "location":  "Austin, Travis County",
+                                  "salary_min":  98066.08,
+                                  "salary_max":  98066.08,
+                                  "salary_is_predicted":  true,
+                                  "currency":  "USD",
+                                  "created_at":  "2026-11-04T02:03:54Z",
+                                  "canonical_url":  "https://www.adzuna.com/details/5952734098?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "5952420224",
+                                  "title":  "Senior Backend Software Engineer",
+                                  "company":  "RealWork Labs, Inc.",
+                                  "location":  "Tarrytown, Travis County",
+                                  "salary_min":  107343.56,
+                                  "salary_max":  107343.56,
+                                  "salary_is_predicted":  true,
+                                  "currency":  "USD",
+                                  "created_at":  "2026-11-03T22:53:52Z",
+                                  "canonical_url":  "https://www.adzuna.com/details/5952420224?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "5945418842",
+                                  "title":  "Senior Software Engineer, Backend (Golang)",
+                                  "company":  "Procore Technologies",
+                                  "location":  "Austin, Travis County",
+                                  "salary_min":  140960,
+                                  "salary_max":  193820,
+                                  "salary_is_predicted":  false,
+                                  "currency":  "USD",
+                                  "created_at":  "2026-10-29T03:32:50Z",
+                                  "canonical_url":  "https://www.adzuna.com/details/5945418842?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "5955884322",
+                                  "title":  "Senior Software Engineer, Backend (Consumer - Risk)",
+                                  "company":  "Coinbase",
+                                  "location":  "Tarrytown, Travis County",
+                                  "salary_min":  223567.28,
+                                  "salary_max":  223567.28,
+                                  "salary_is_predicted":  true,
+                                  "currency":  "USD",
+                                  "created_at":  "2026-11-06T14:07:15Z",
+                                  "canonical_url":  "https://www.adzuna.com/details/5955884322?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "5938103408",
+                                  "title":  "Senior Software Engineer",
+                                  "company":  "Coinbase",
+                                  "location":  "Tarrytown, Travis County",
+                                  "salary_min":  240368.81,
+                                  "salary_max":  240368.81,
+                                  "salary_is_predicted":  true,
+                                  "currency":  "USD",
+                                  "created_at":  "2026-10-22T11:34:12Z",
+                                  "canonical_url":  "https://www.adzuna.com/details/5938103408?utm_medium=api\u0026utm_source=56278892"
+                              }
+                          ],
+    "markdown_report":  "# ScoutIQ Talent Market Intelligence Report: Senior Backend Software Engineer (Austin, TX)\n\n**Status:** `completed` | **Overall Confidence:** `Low` | **Hiring Outlook:** `Hard to fill`\n\n## Executive Summary\nThe Austin, TX market for Senior Backend Software Engineers shows low demand with 8 unique relevant postings and a high top-3 employer concentration of 62.5%. Compensation is fully disclosed at 100.0% with a median salary of USD 170,140.83.\n\n## Hiring Outlook\n- **Classification:** Hard to fill\n- **Reason:** Niche or concentrated market (8 relevant postings, top-3 employer share 62.5%, salary disclosure 100.0%).\n- **Limitation:** Job postings measure employer hiring demand and do not directly measure candidate supply.\n\n## Key Market Metrics\n- **API-Reported Total Results:** 9\n- **Retrieved Postings:** 15\n- **Unique Postings:** 8\n- **Relevant Postings Analysed:** 8\n- **Published in Last 7 Days:** 3\n- **Median Annual Salary:** USD 170,141\n- **Middle 50% (IQR):** USD 152,378 - 196,071\n- **Salary Disclosure Rate:** 100.0% (8/8 postings; 2 employer-disclosed, 6 provider-estimated)\n\n## Key Insights\n1. **Employer Concentration and Market Share** *(Confidence: High, Supporting Postings: 8)*\n   The market features 8 unique relevant postings with a top-3 employer concentration of 62.5%, led by Charles Schwab and Coinbase (2 postings each).\n2. **Salary Distribution and Disclosure** *(Confidence: High, Supporting Postings: 8)*\n   Salary disclosure is 100.0% across all 8 relevant postings, with a median salary of USD 170,140.83 and an IQR range of USD 152,378 to 196,071.\n3. **Top Technical Skills Demand** *(Confidence: High, Supporting Postings: 3)*\n   Backend is the leading technical skill appearing in 3.0 postings (37.5%), followed by Crypto and Java at 2.0 postings (25.0%) each.\n\n## Recommendations\n- **Suggested Job Title:** Austin, TX Senior Backend Software Engineer Talent Market Brief\n- **Recommended Salary Band:** USD 152,378 - 196,071 (Median: USD 170,141)\n- **Top Skills to Highlight:** Backend, Crypto, Java, Backend development, Fastify, Go\n- **Rationale:** Based on the concentrated market structure and 100% salary transparency, targeting top employers like Charles Schwab and Coinbase while aligning qualifications with Backend and Java skills will maximize competitiveness.\n\n## Top Requested Technical Skills\n- **Backend:** 3 postings (37.5%)\n- **Crypto:** 2 postings (25.0%)\n- **Java:** 2 postings (25.0%)\n- **Backend development:** 1 postings (12.5%)\n- **Fastify:** 1 postings (12.5%)\n- **Go:** 1 postings (12.5%)\n- **Golang:** 1 postings (12.5%)\n- **Microservice:** 1 postings (12.5%)\n- **MongoDB:** 1 postings (12.5%)\n- **ORMs:** 1 postings (12.5%)\n\n## Top Hiring Employers\n- **Charles Schwab:** 2 postings (25.0%)\n- **Coinbase:** 2 postings (25.0%)\n- **Self Financial:** 1 postings (12.5%)\n- **RealWork Jobs:** 1 postings (12.5%)\n- **RealWork Labs, Inc.:** 1 postings (12.5%)\n- **Procore Technologies:** 1 postings (12.5%)\n\n## Run Notes, Assumptions \u0026 Limitations\n- **Thread ID:** `01197106-b606-47ea-96c3-ed03810b72b5`\n- **Search Attempts:** 3\n- **Confidence Reasoning:** Limited evidence (8 relevant postings, 100.0% salary disclosure); treat directional findings with caution.\n- **Assumptions:** Retry 1: Expanded title variants to [\u0027Senior Backend Software Engineer Specialist\u0027, \u0027Associate Senior Backend Software Engineer\u0027, \u0027Senior Backend Software Engineer Lead\u0027] while preserving location and role.; Retry 2: Expanded lookback window from 30 to 60 days.; Salary midpoints computed as (salary_min + salary_max) / 2 when both bounds are provided; otherwise single bound is used.\n- **Limitations:** Search broadening exhausted after 3 attempts; proceeding with 8 relevant postings (below target threshold of 10).; Job postings measure employer hiring demand and do not directly measure candidate supply."
+}

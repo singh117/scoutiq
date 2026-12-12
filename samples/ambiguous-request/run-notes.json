@@ -1,0 +1,36 @@
+﻿{
+    "thread_id":  "01197106-b606-47ea-96c3-ed03810b72b5",
+    "questions_asked":  [
+                            "What specific engineering discipline are you looking for (e.g., Software, Mechanical, Civil, Electrical)?",
+                            "Which city or region in Texas would you like to focus on?",
+                            "What level of seniority are you targeting (e.g., Junior, Senior, Lead)?"
+                        ],
+    "answers_received":  [
+                             "Backend Software Engineer",
+                             "Austin, TX",
+                             "Senior"
+                         ],
+    "search_attempts":  3,
+    "search_queries_executed":  [
+                                    "Senior Backend Software Engineer",
+                                    "Senior Backend Software Engineer",
+                                    "Senior Backend Software Engineer"
+                                ],
+    "api_reported_total":  9,
+    "retrieved_postings":  15,
+    "unique_postings":  8,
+    "postings_analysed":  8,
+    "assumptions":  [
+                        "Retry 1: Expanded title variants to [\u0027Senior Backend Software Engineer Specialist\u0027, \u0027Associate Senior Backend Software Engineer\u0027, \u0027Senior Backend Software Engineer Lead\u0027] while preserving location and role.",
+                        "Retry 2: Expanded lookback window from 30 to 60 days.",
+                        "Salary midpoints computed as (salary_min + salary_max) / 2 when both bounds are provided; otherwise single bound is used."
+                    ],
+    "limitations":  [
+                        "Search broadening exhausted after 3 attempts; proceeding with 8 relevant postings (below target threshold of 10).",
+                        "Job postings measure employer hiring demand and do not directly measure candidate supply."
+                    ],
+    "data_quality_warnings":  [
+
+                              ],
+    "generated_at":  "2026-12-12T09:24:52.025920Z"
+}

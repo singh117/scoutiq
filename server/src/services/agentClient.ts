@@ -1,0 +1,53 @@
+import axios from "axios";
+import { env } from "../config/env.js";
+
+const http = axios.create({
+  baseURL: env.agentServiceUrl,
+  timeout: 120000,
+});
+
+export interface AgentStartPayload {
+  thread_id?: string;
+  original_request: string;
+  role?: string;
+  location?: string;
+  country?: string;
+  seniority?: string;
+  work_mode?: string;
+  currency?: string;
+  require_plan_approval?: boolean;
+}
+
+export interface AgentResponse {
+  thread_id: string;
+  status: string;
+  interrupt: Record<string, unknown> | null;
+  search_plan: Record<string, unknown> | null;
+  execution_events: Array<Record<string, unknown>>;
+  final_brief: Record<string, unknown> | null;
+  errors: string[];
+}
+
+export const agentClient = {
+  async startResearch(payload: AgentStartPayload): Promise<AgentResponse> {
+    const { data } = await http.post<AgentResponse>("/internal/research/start", payload);
+    return data;
+  },
+
+  async resumeResearch(threadId: string, answers: string[]): Promise<AgentResponse> {
+    const { data } = await http.post<AgentResponse>(`/internal/research/${threadId}/resume`, { answers });
+    return data;
+  },
+
+  async approvePlan(threadId: string, searchPlan?: Record<string, unknown>): Promise<AgentResponse> {
+    const { data } = await http.post<AgentResponse>(`/internal/research/${threadId}/approve`, {
+      search_plan: searchPlan ?? null,
+    });
+    return data;
+  },
+
+  async getStatus(threadId: string): Promise<AgentResponse> {
+    const { data } = await http.get<AgentResponse>(`/internal/research/${threadId}/status`);
+    return data;
+  },
+};

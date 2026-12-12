@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+    background-color: #f8fafc;
+    color: #0f172a;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Centralized Dark Mode Design Tokens (RGB channels for Tailwind <alpha-value> support; Light Mode untouched) */
+  html.dark {
+    color-scheme: dark;
+    --sq-bg: 9 13 22;               /* #090D16 */
+    --sq-nav: 13 19 32;             /* #0D1320 */
+    --sq-surface: 17 24 39;         /* #111827 */
+    --sq-surface-elevated: 23 32 51;/* #172033 */
+    --sq-input: 13 21 36;           /* #0D1524 */
+    --sq-text-primary: 241 245 249; /* #F1F5F9 */
+    --sq-text-secondary: 161 174 192;/* #A1AEC0 */
+    --sq-text-muted: 116 129 151;   /* #748197 */
+    --sq-border: 37 50 71;          /* #253247 */
+    --sq-border-hover: 51 69 99;    /* #334563 */
+    --sq-accent: 129 140 248;       /* #818CF8 */
+    --sq-accent-hover: 99 102 241;  /* #6366F1 */
+    --sq-success: 52 211 153;       /* #34D399 */
+    --sq-warning: 251 191 36;       /* #FBBF24 */
+    --sq-error: 251 113 133;        /* #FB7185 */
+  }
+
+  html.dark body {
+    background-color: rgb(var(--sq-bg));
+    color: rgb(var(--sq-text-primary));
+  }
+
+  /* Dark Mode Scrollbars */
+  html.dark ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  html.dark ::-webkit-scrollbar-track {
+    background: rgb(var(--sq-bg));
+  }
+  html.dark ::-webkit-scrollbar-thumb {
+    background: rgb(var(--sq-border));
+    border-radius: 9999px;
+  }
+  html.dark ::-webkit-scrollbar-thumb:hover {
+    background: rgb(var(--sq-border-hover));
+  }
+
+  /* Native Select Dropdown Options in Dark Mode */
+  html.dark select option {
+    background-color: rgb(var(--sq-surface-elevated));
+    color: rgb(var(--sq-text-primary));
+  }
+
+  /* Recharts Dark Mode Base */
+  html.dark .recharts-wrapper,
+  html.dark .recharts-surface {
+    background-color: transparent;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}

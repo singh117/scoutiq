@@ -1,0 +1,1063 @@
+﻿{
+    "status":  "completed",
+    "role":  "Data Analyst",
+    "location":  "Bangalore",
+    "country":  "in",
+    "summary":  "The Bangalore Data Analyst market exhibits competitive hiring demand across 49 sampled postings, led by top employers such as Eurofins GSC IT DC. Salary disclosures indicate a median compensation of INR 1,275,000 with an interquartile range between INR 1,100,000 and INR 1,562,500. Key technical skill requirements are dominated by Data Science, Data Analytics, and SQL.",
+    "overall_confidence":  "Medium",
+    "confidence_reasoning":  "Based on 49 relevant postings (12.2% salary disclosure); moderate sample size or partial compensation visibility.",
+    "insights":  [
+                     {
+                         "title":  "Salary Distribution \u0026 Disclosure",
+                         "finding":  "Salary disclosure rate is 12.2% (6 postings), with a median salary of INR 1,275,000, 25th percentile of INR 1,100,000, and 75th percentile of INR 1,562,500.",
+                         "confidence":  "Medium",
+                         "supporting_posting_count":  6,
+                         "evidence_references":  [
+                                                     "5987233012",
+                                                     "5997996462",
+                                                     "5964494066",
+                                                     "5963084588",
+                                                     "5967974292",
+                                                     "5993596793"
+                                                 ],
+                         "caveat":  "Based on 6 disclosing postings out of 49 total sampled."
+                     },
+                     {
+                         "title":  "Employer Demand \u0026 Concentration",
+                         "finding":  "Hiring demand is competitive with 49 relevant unique postings sampled, led by Eurofins GSC IT DC (6.1% share), Smiths Detection (4.1%), Euromonitor (4.1%), and HyrHub (4.1%).",
+                         "confidence":  "High",
+                         "supporting_posting_count":  49,
+                         "evidence_references":  [
+                                                     "Eurofins GSC IT DC",
+                                                     "Smiths Detection",
+                                                     "Euromonitor",
+                                                     "HyrHub"
+                                                 ],
+                         "caveat":  "Top 3 employers represent 14.3% share; market leadership is fragmented across multiple firms."
+                     },
+                     {
+                         "title":  "In-Demand Technical Skills",
+                         "finding":  "Top technical skills demanded include Data Science (12.2%), Data Analytics (10.2%), Analytics (8.2%), Artificial Intelligence (8.2%), and SQL (8.2%).",
+                         "confidence":  "High",
+                         "supporting_posting_count":  49,
+                         "evidence_references":  [
+                                                     "5963084588",
+                                                     "5964494066",
+                                                     "5965395340",
+                                                     "5975254354",
+                                                     "5978647204",
+                                                     "5996252513",
+                                                     "5986177203",
+                                                     "5988869388",
+                                                     "5988869393",
+                                                     "5993356835",
+                                                     "6000805227",
+                                                     "5983734064",
+                                                     "5993596793",
+                                                     "5996767200"
+                                                 ],
+                         "caveat":  "Skill mentions reflect frequency across sampled postings."
+                     }
+                 ],
+    "recommendations":  {
+                            "suggested_job_title":  "Data Analyst Talent Market Intelligence - Bangalore",
+                            "recommended_salary_band":  "INR 1,100,000 - 1,562,500 (Median: INR 1,275,000)",
+                            "salary_band_supported":  true,
+                            "top_skills_to_highlight":  [
+                                                            "Data Science",
+                                                            "Data Analytics",
+                                                            "Analytics",
+                                                            "Artificial Intelligence",
+                                                            "SQL",
+                                                            "Business Analysis"
+                                                        ],
+                            "rationale":  "Candidates should target high-frequency technical proficiencies like Data Science, Data Analytics, and SQL while leveraging the transparent salary baseline (INR 1,100,000 to INR 1,562,500 IQR) during negotiations. Employers can capitalize on the fragmented market structure by highlighting competitive compensation packages beyond the 12.2% disclosure benchmark."
+                        },
+    "hiring_outlook":  {
+                           "label":  "Competitive",
+                           "reason":  "Strong active demand (49 relevant postings sampled; 212 total reported) distributed across multiple employers (top-3 share 14.3%).",
+                           "demand_score":  0.86,
+                           "limitation_disclosure":  "Job postings measure employer hiring demand and do not directly measure candidate supply."
+                       },
+    "salary_statistics":  {
+                              "currency":  "INR",
+                              "mixed_currencies_detected":  false,
+                              "currencies_seen":  [
+                                                      "INR"
+                                                  ],
+                              "total_postings":  49,
+                              "postings_with_salary":  6,
+                              "employer_disclosed_count":  6,
+                              "provider_estimated_count":  0,
+                              "disclosure_rate_pct":  12.2,
+                              "median":  1275000,
+                              "p25":  1100000,
+                              "p75":  1562500,
+                              "min_salary":  600000,
+                              "max_salary":  1950000,
+                              "iqr_range":  "INR 1,100,000 - 1,562,500",
+                              "hourly_converted_count":  0,
+                              "normalization_notes":  [
+                                                          "Salary midpoints computed as (salary_min + salary_max) / 2 when both bounds are provided; otherwise single bound is used."
+                                                      ],
+                              "insufficient_evidence":  false,
+                              "supporting_posting_ids":  [
+                                                             "5987233012",
+                                                             "5997996462",
+                                                             "5964494066",
+                                                             "5963084588",
+                                                             "5967974292",
+                                                             "5993596793"
+                                                         ]
+                          },
+    "skill_statistics":  {
+                             "total_postings_analysed":  49,
+                             "top_technical_skills":  [
+                                                          {
+                                                              "skill":  "Data Science",
+                                                              "category":  "technical",
+                                                              "count":  6,
+                                                              "percentage":  12.2,
+                                                              "supporting_posting_ids":  [
+                                                                                             "5963084588",
+                                                                                             "5964494066",
+                                                                                             "5965395340",
+                                                                                             "5975254354",
+                                                                                             "5978647204",
+                                                                                             "5996252513"
+                                                                                         ]
+                                                          },
+                                                          {
+                                                              "skill":  "Data Analytics",
+                                                              "category":  "technical",
+                                                              "count":  5,
+                                                              "percentage":  10.2,
+                                                              "supporting_posting_ids":  [
+                                                                                             "5986177203",
+                                                                                             "5988869388",
+                                                                                             "5988869393",
+                                                                                             "5993356835",
+                                                                                             "6000805227"
+                                                                                         ]
+                                                          },
+                                                          {
+                                                              "skill":  "Analytics",
+                                                              "category":  "technical",
+                                                              "count":  4,
+                                                              "percentage":  8.2,
+                                                              "supporting_posting_ids":  [
+                                                                                             "5987835937",
+                                                                                             "5989786317",
+                                                                                             "5996255177",
+                                                                                             "5996767200"
+                                                                                         ]
+                                                          },
+                                                          {
+                                                              "skill":  "Artificial Intelligence",
+                                                              "category":  "technical",
+                                                              "count":  4,
+                                                              "percentage":  8.2,
+                                                              "supporting_posting_ids":  [
+                                                                                             "5965395340",
+                                                                                             "5987239980",
+                                                                                             "5988869388",
+                                                                                             "5988869393"
+                                                                                         ]
+                                                          },
+                                                          {
+                                                              "skill":  "SQL",
+                                                              "category":  "technical",
+                                                              "count":  4,
+                                                              "percentage":  8.2,
+                                                              "supporting_posting_ids":  [
+                                                                                             "5983734064",
+                                                                                             "5993596793",
+                                                                                             "5996767200",
+                                                                                             "6000805227"
+                                                                                         ]
+                                                          },
+                                                          {
+                                                              "skill":  "Business Analysis",
+                                                              "category":  "technical",
+                                                              "count":  3,
+                                                              "percentage":  6.1,
+                                                              "supporting_posting_ids":  [
+                                                                                             "5963084588",
+                                                                                             "5964494066",
+                                                                                             "5967974292"
+                                                                                         ]
+                                                          },
+                                                          {
+                                                              "skill":  "Business Intelligence",
+                                                              "category":  "technical",
+                                                              "count":  3,
+                                                              "percentage":  6.1,
+                                                              "supporting_posting_ids":  [
+                                                                                             "5982300432",
+                                                                                             "5988869388",
+                                                                                             "5988869393"
+                                                                                         ]
+                                                          },
+                                                          {
+                                                              "skill":  "Data Quality",
+                                                              "category":  "technical",
+                                                              "count":  3,
+                                                              "percentage":  6.1,
+                                                              "supporting_posting_ids":  [
+                                                                                             "5972408749",
+                                                                                             "5987835937",
+                                                                                             "5989786317"
+                                                                                         ]
+                                                          },
+                                                          {
+                                                              "skill":  "Reporting",
+                                                              "category":  "technical",
+                                                              "count":  3,
+                                                              "percentage":  6.1,
+                                                              "supporting_posting_ids":  [
+                                                                                             "5987835937",
+                                                                                             "5989786317",
+                                                                                             "5996255177"
+                                                                                         ]
+                                                          },
+                                                          {
+                                                              "skill":  "Clinical Data Analysis",
+                                                              "category":  "technical",
+                                                              "count":  2,
+                                                              "percentage":  4.1,
+                                                              "supporting_posting_ids":  [
+                                                                                             "5963084588",
+                                                                                             "5964494066"
+                                                                                         ]
+                                                          },
+                                                          {
+                                                              "skill":  "Dashboards",
+                                                              "category":  "technical",
+                                                              "count":  2,
+                                                              "percentage":  4.1,
+                                                              "supporting_posting_ids":  [
+                                                                                             "5983333533",
+                                                                                             "5997996462"
+                                                                                         ]
+                                                          },
+                                                          {
+                                                              "skill":  "Data Cleansing",
+                                                              "category":  "technical",
+                                                              "count":  2,
+                                                              "percentage":  4.1,
+                                                              "supporting_posting_ids":  [
+                                                                                             "5993596793",
+                                                                                             "6000805333"
+                                                                                         ]
+                                                          }
+                                                      ],
+                             "top_soft_skills":  [
+                                                     {
+                                                         "skill":  "Automation",
+                                                         "category":  "soft",
+                                                         "count":  2,
+                                                         "percentage":  4.1,
+                                                         "supporting_posting_ids":  [
+                                                                                        "5993596793",
+                                                                                        "6000805227"
+                                                                                    ]
+                                                     },
+                                                     {
+                                                         "skill":  "Leadership",
+                                                         "category":  "soft",
+                                                         "count":  2,
+                                                         "percentage":  4.1,
+                                                         "supporting_posting_ids":  [
+                                                                                        "5988869388",
+                                                                                        "5988869393"
+                                                                                    ]
+                                                     },
+                                                     {
+                                                         "skill":  "Analytically Minded",
+                                                         "category":  "soft",
+                                                         "count":  1,
+                                                         "percentage":  2,
+                                                         "supporting_posting_ids":  [
+                                                                                        "5985833675"
+                                                                                    ]
+                                                     },
+                                                     {
+                                                         "skill":  "Bold Ideas",
+                                                         "category":  "soft",
+                                                         "count":  1,
+                                                         "percentage":  2,
+                                                         "supporting_posting_ids":  [
+                                                                                        "5970562569"
+                                                                                    ]
+                                                     },
+                                                     {
+                                                         "skill":  "Communication",
+                                                         "category":  "soft",
+                                                         "count":  1,
+                                                         "percentage":  2,
+                                                         "supporting_posting_ids":  [
+                                                                                        "5972370915"
+                                                                                    ]
+                                                     },
+                                                     {
+                                                         "skill":  "Continuous Improvement",
+                                                         "category":  "soft",
+                                                         "count":  1,
+                                                         "percentage":  2,
+                                                         "supporting_posting_ids":  [
+                                                                                        "5995666089"
+                                                                                    ]
+                                                     },
+                                                     {
+                                                         "skill":  "Creative",
+                                                         "category":  "soft",
+                                                         "count":  1,
+                                                         "percentage":  2,
+                                                         "supporting_posting_ids":  [
+                                                                                        "5987462482"
+                                                                                    ]
+                                                     },
+                                                     {
+                                                         "skill":  "Creativity",
+                                                         "category":  "soft",
+                                                         "count":  1,
+                                                         "percentage":  2,
+                                                         "supporting_posting_ids":  [
+                                                                                        "5972595057"
+                                                                                    ]
+                                                     },
+                                                     {
+                                                         "skill":  "Curiosity",
+                                                         "category":  "soft",
+                                                         "count":  1,
+                                                         "percentage":  2,
+                                                         "supporting_posting_ids":  [
+                                                                                        "5972595057"
+                                                                                    ]
+                                                     },
+                                                     {
+                                                         "skill":  "Data-Driven",
+                                                         "category":  "soft",
+                                                         "count":  1,
+                                                         "percentage":  2,
+                                                         "supporting_posting_ids":  [
+                                                                                        "5985833675"
+                                                                                    ]
+                                                     },
+                                                     {
+                                                         "skill":  "Detail-Oriented",
+                                                         "category":  "soft",
+                                                         "count":  1,
+                                                         "percentage":  2,
+                                                         "supporting_posting_ids":  [
+                                                                                        "5997996462"
+                                                                                    ]
+                                                     },
+                                                     {
+                                                         "skill":  "Documentation",
+                                                         "category":  "soft",
+                                                         "count":  1,
+                                                         "percentage":  2,
+                                                         "supporting_posting_ids":  [
+                                                                                        "5987233012"
+                                                                                    ]
+                                                     }
+                                                 ]
+                         },
+    "employer_statistics":  {
+                                "api_reported_total":  212,
+                                "retrieved_postings":  50,
+                                "unique_postings":  49,
+                                "relevant_postings":  49,
+                                "recently_published_7d":  17,
+                                "top_employers":  [
+                                                      {
+                                                          "company":  "Eurofins GSC IT DC",
+                                                          "count":  3,
+                                                          "share_pct":  6.1
+                                                      },
+                                                      {
+                                                          "company":  "Smiths Detection",
+                                                          "count":  2,
+                                                          "share_pct":  4.1
+                                                      },
+                                                      {
+                                                          "company":  "Euromonitor",
+                                                          "count":  2,
+                                                          "share_pct":  4.1
+                                                      },
+                                                      {
+                                                          "company":  "HyrHub",
+                                                          "count":  2,
+                                                          "share_pct":  4.1
+                                                      },
+                                                      {
+                                                          "company":  "India’s first online school",
+                                                          "count":  1,
+                                                          "share_pct":  2
+                                                      },
+                                                      {
+                                                          "company":  "ascendion",
+                                                          "count":  1,
+                                                          "share_pct":  2
+                                                      },
+                                                      {
+                                                          "company":  "Gururo",
+                                                          "count":  1,
+                                                          "share_pct":  2
+                                                      },
+                                                      {
+                                                          "company":  "IBM",
+                                                          "count":  1,
+                                                          "share_pct":  2
+                                                      },
+                                                      {
+                                                          "company":  "CertifyOS",
+                                                          "count":  1,
+                                                          "share_pct":  2
+                                                      },
+                                                      {
+                                                          "company":  "Fam",
+                                                          "count":  1,
+                                                          "share_pct":  2
+                                                      }
+                                                  ],
+                                "employer_concentration_top3_pct":  14.3,
+                                "date_distribution":  [
+                                                          {
+                                                              "bucket":  "0-7 days",
+                                                              "count":  17
+                                                          },
+                                                          {
+                                                              "bucket":  "8-14 days",
+                                                              "count":  14
+                                                          },
+                                                          {
+                                                              "bucket":  "15-30 days",
+                                                              "count":  18
+                                                          }
+                                                      ],
+                                "work_mode_distribution":  {
+                                                               "unspecified":  47,
+                                                               "onsite":  2
+                                                           }
+                            },
+    "run_notes":  {
+                      "thread_id":  "b1d2ba91-22c1-46a8-8bbd-89bc55065442",
+                      "questions_asked":  [
+
+                                          ],
+                      "answers_received":  [
+
+                                           ],
+                      "search_attempts":  1,
+                      "search_queries_executed":  [
+                                                      "Data Analyst"
+                                                  ],
+                      "api_reported_total":  212,
+                      "retrieved_postings":  50,
+                      "unique_postings":  49,
+                      "postings_analysed":  49,
+                      "assumptions":  [
+                                          "Salary midpoints computed as (salary_min + salary_max) / 2 when both bounds are provided; otherwise single bound is used."
+                                      ],
+                      "limitations":  [
+                                          "Job postings measure employer hiring demand and do not directly measure candidate supply."
+                                      ],
+                      "data_quality_warnings":  [
+
+                                                ],
+                      "generated_at":  "2026-12-12T09:23:54.972198Z"
+                  },
+    "evidence_postings":  [
+                              {
+                                  "posting_id":  "5969568911",
+                                  "title":  "Data Analyst",
+                                  "company":  "Eurofins GSC IT DC",
+                                  "location":  "Bangalore, Karnataka",
+                                  "salary_min":  null,
+                                  "salary_max":  null,
+                                  "salary_is_predicted":  false,
+                                  "currency":  "INR",
+                                  "created_at":  "2026-11-18T06:48:50Z",
+                                  "canonical_url":  "https://www.adzuna.in/details/5969568911?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "5983734064",
+                                  "title":  "Data Analyst",
+                                  "company":  "Smiths Detection",
+                                  "location":  "Bangalore, Karnataka",
+                                  "salary_min":  null,
+                                  "salary_max":  null,
+                                  "salary_is_predicted":  false,
+                                  "currency":  "INR",
+                                  "created_at":  "2026-12-01T07:05:49Z",
+                                  "canonical_url":  "https://www.adzuna.in/details/5983734064?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "5989783492",
+                                  "title":  "Data Analyst",
+                                  "company":  "India’s first online school",
+                                  "location":  "Bangalore, Karnataka",
+                                  "salary_min":  null,
+                                  "salary_max":  null,
+                                  "salary_is_predicted":  false,
+                                  "currency":  "INR",
+                                  "created_at":  "2026-12-04T22:07:50Z",
+                                  "canonical_url":  "https://www.adzuna.in/details/5989783492?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "5987239980",
+                                  "title":  "Data Analyst",
+                                  "company":  "ascendion",
+                                  "location":  "Bangalore, Karnataka",
+                                  "salary_min":  null,
+                                  "salary_max":  null,
+                                  "salary_is_predicted":  false,
+                                  "currency":  "INR",
+                                  "created_at":  "2026-12-03T09:43:44Z",
+                                  "canonical_url":  "https://www.adzuna.in/details/5987239980?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "5972370915",
+                                  "title":  "Data Analyst",
+                                  "company":  "Gururo",
+                                  "location":  "Bangalore, Karnataka",
+                                  "salary_min":  null,
+                                  "salary_max":  null,
+                                  "salary_is_predicted":  false,
+                                  "currency":  "INR",
+                                  "created_at":  "2026-11-20T09:33:51Z",
+                                  "canonical_url":  "https://www.adzuna.in/details/5972370915?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "5982300432",
+                                  "title":  "Data Analyst",
+                                  "company":  "IBM",
+                                  "location":  "Bangalore, Karnataka",
+                                  "salary_min":  null,
+                                  "salary_max":  null,
+                                  "salary_is_predicted":  false,
+                                  "currency":  "INR",
+                                  "created_at":  "2026-11-29T09:41:51Z",
+                                  "canonical_url":  "https://www.adzuna.in/details/5982300432?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "5963066900",
+                                  "title":  "Data Analyst",
+                                  "company":  "CertifyOS",
+                                  "location":  "Bangalore, Karnataka",
+                                  "salary_min":  null,
+                                  "salary_max":  null,
+                                  "salary_is_predicted":  false,
+                                  "currency":  "INR",
+                                  "created_at":  "2026-11-12T18:12:38Z",
+                                  "canonical_url":  "https://www.adzuna.in/details/5963066900?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "5964774530",
+                                  "title":  "Data Analyst",
+                                  "company":  "Fam",
+                                  "location":  "Bangalore, Karnataka",
+                                  "salary_min":  null,
+                                  "salary_max":  null,
+                                  "salary_is_predicted":  false,
+                                  "currency":  "INR",
+                                  "created_at":  "2026-11-13T22:20:16Z",
+                                  "canonical_url":  "https://www.adzuna.in/details/5964774530?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "6000805227",
+                                  "title":  "Data Analyst",
+                                  "company":  "Kyndryl",
+                                  "location":  "Bangalore, Karnataka",
+                                  "salary_min":  null,
+                                  "salary_max":  null,
+                                  "salary_is_predicted":  false,
+                                  "currency":  "INR",
+                                  "created_at":  "2026-12-12T12:46:17Z",
+                                  "canonical_url":  "https://www.adzuna.in/details/6000805227?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "5972408749",
+                                  "title":  "Data Analyst",
+                                  "company":  "Aditi Tech Consulting Private Limited",
+                                  "location":  "Bangalore, Karnataka",
+                                  "salary_min":  null,
+                                  "salary_max":  null,
+                                  "salary_is_predicted":  false,
+                                  "currency":  "INR",
+                                  "created_at":  "2026-11-20T09:41:04Z",
+                                  "canonical_url":  "https://www.adzuna.in/details/5972408749?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "5979238099",
+                                  "title":  "Data Analyst",
+                                  "company":  "Zimmer Biomet",
+                                  "location":  "Bangalore, Karnataka",
+                                  "salary_min":  null,
+                                  "salary_max":  null,
+                                  "salary_is_predicted":  false,
+                                  "currency":  "INR",
+                                  "created_at":  "2026-11-26T12:42:37Z",
+                                  "canonical_url":  "https://www.adzuna.in/details/5979238099?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "5995666089",
+                                  "title":  "Data Analyst",
+                                  "company":  "Danaher Corporation",
+                                  "location":  "Bangalore, Karnataka",
+                                  "salary_min":  null,
+                                  "salary_max":  null,
+                                  "salary_is_predicted":  false,
+                                  "currency":  "INR",
+                                  "created_at":  "2026-12-09T12:44:10Z",
+                                  "canonical_url":  "https://www.adzuna.in/details/5995666089?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "6000804540",
+                                  "title":  "Data Analyst",
+                                  "company":  "Insight Global",
+                                  "location":  "Bangalore, Karnataka",
+                                  "salary_min":  null,
+                                  "salary_max":  null,
+                                  "salary_is_predicted":  false,
+                                  "currency":  "INR",
+                                  "created_at":  "2026-12-12T12:46:12Z",
+                                  "canonical_url":  "https://www.adzuna.in/details/6000804540?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "5996767200",
+                                  "title":  "Senior Data Analyst",
+                                  "company":  "Smiths Detection",
+                                  "location":  "Bangalore, Karnataka",
+                                  "salary_min":  null,
+                                  "salary_max":  null,
+                                  "salary_is_predicted":  false,
+                                  "currency":  "INR",
+                                  "created_at":  "2026-12-10T07:20:23Z",
+                                  "canonical_url":  "https://www.adzuna.in/details/5996767200?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "5987233012",
+                                  "title":  "Sr. Data Analyst",
+                                  "company":  "Time Hack Consulting",
+                                  "location":  "Bangalore, Karnataka",
+                                  "salary_min":  1200000,
+                                  "salary_max":  2000000,
+                                  "salary_is_predicted":  false,
+                                  "currency":  "INR",
+                                  "created_at":  "2026-12-03T09:40:21Z",
+                                  "canonical_url":  "https://www.adzuna.in/details/5987233012?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "5988869393",
+                                  "title":  "Senior Data Analyst",
+                                  "company":  "Eurofins GSC IT DC",
+                                  "location":  "Bangalore, Karnataka",
+                                  "salary_min":  null,
+                                  "salary_max":  null,
+                                  "salary_is_predicted":  false,
+                                  "currency":  "INR",
+                                  "created_at":  "2026-12-04T07:24:41Z",
+                                  "canonical_url":  "https://www.adzuna.in/details/5988869393?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "5996252513",
+                                  "title":  "Data Analyst II",
+                                  "company":  "MiQ",
+                                  "location":  "Bangalore, Karnataka",
+                                  "salary_min":  null,
+                                  "salary_max":  null,
+                                  "salary_is_predicted":  false,
+                                  "currency":  "INR",
+                                  "created_at":  "2026-12-09T22:13:58Z",
+                                  "canonical_url":  "https://www.adzuna.in/details/5996252513?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "5997996462",
+                                  "title":  "Senior Data Analyst",
+                                  "company":  "Scripbox",
+                                  "location":  "Richmond Town, Bangalore",
+                                  "salary_min":  1100000,
+                                  "salary_max":  1800000,
+                                  "salary_is_predicted":  false,
+                                  "currency":  "INR",
+                                  "created_at":  "2026-12-10T20:50:04Z",
+                                  "canonical_url":  "https://www.adzuna.in/details/5997996462?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "5991319463",
+                                  "title":  "Data Analyst- Finance",
+                                  "company":  "Paytm",
+                                  "location":  "Bangalore, Karnataka",
+                                  "salary_min":  null,
+                                  "salary_max":  null,
+                                  "salary_is_predicted":  false,
+                                  "currency":  "INR",
+                                  "created_at":  "2026-12-05T22:11:21Z",
+                                  "canonical_url":  "https://www.adzuna.in/details/5991319463?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "5986177203",
+                                  "title":  "(Senior) Data Analyst",
+                                  "company":  "Euromonitor",
+                                  "location":  "Bangalore, Karnataka",
+                                  "salary_min":  null,
+                                  "salary_max":  null,
+                                  "salary_is_predicted":  false,
+                                  "currency":  "INR",
+                                  "created_at":  "2026-12-02T18:18:10Z",
+                                  "canonical_url":  "https://www.adzuna.in/details/5986177203?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "5970531286",
+                                  "title":  "Senior Data Analyst",
+                                  "company":  "Noora Health",
+                                  "location":  "Indiranagar, Bangalore",
+                                  "salary_min":  null,
+                                  "salary_max":  null,
+                                  "salary_is_predicted":  false,
+                                  "currency":  "INR",
+                                  "created_at":  "2026-11-18T22:11:44Z",
+                                  "canonical_url":  "https://www.adzuna.in/details/5970531286?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "5994548741",
+                                  "title":  "Senior Data Analyst",
+                                  "company":  "7-Eleven Global Solution Center – India",
+                                  "location":  "Bangalore, Karnataka",
+                                  "salary_min":  null,
+                                  "salary_max":  null,
+                                  "salary_is_predicted":  false,
+                                  "currency":  "INR",
+                                  "created_at":  "2026-12-08T18:22:15Z",
+                                  "canonical_url":  "https://www.adzuna.in/details/5994548741?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "5973111570",
+                                  "title":  "AI Data Analyst",
+                                  "company":  "Rockwell Automation",
+                                  "location":  "Bangalore, Karnataka",
+                                  "salary_min":  null,
+                                  "salary_max":  null,
+                                  "salary_is_predicted":  false,
+                                  "currency":  "INR",
+                                  "created_at":  "2026-11-20T22:34:58Z",
+                                  "canonical_url":  "https://www.adzuna.in/details/5973111570?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "5990723811",
+                                  "title":  "Senior Data Analyst",
+                                  "company":  "Epsilon",
+                                  "location":  "Ramakrishna Hegde Nagar, Bangalore",
+                                  "salary_min":  null,
+                                  "salary_max":  null,
+                                  "salary_is_predicted":  false,
+                                  "currency":  "INR",
+                                  "created_at":  "2026-12-05T12:41:12Z",
+                                  "canonical_url":  "https://www.adzuna.in/details/5990723811?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "5987462482",
+                                  "title":  "Senior Data Analyst",
+                                  "company":  "Target",
+                                  "location":  "Bangalore, Karnataka",
+                                  "salary_min":  null,
+                                  "salary_max":  null,
+                                  "salary_is_predicted":  false,
+                                  "currency":  "INR",
+                                  "created_at":  "2026-12-03T12:43:48Z",
+                                  "canonical_url":  "https://www.adzuna.in/details/5987462482?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "5964494066",
+                                  "title":  "Clinical Data Analyst",
+                                  "company":  "HyrHub",
+                                  "location":  "Bangalore, Karnataka",
+                                  "salary_min":  700000,
+                                  "salary_max":  1500000,
+                                  "salary_is_predicted":  false,
+                                  "currency":  "INR",
+                                  "created_at":  "2026-11-13T18:33:17Z",
+                                  "canonical_url":  "https://www.adzuna.in/details/5964494066?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "5983333533",
+                                  "title":  "DATA ANALYST L3",
+                                  "company":  "Wipro",
+                                  "location":  "Bangalore, Karnataka",
+                                  "salary_min":  null,
+                                  "salary_max":  null,
+                                  "salary_is_predicted":  false,
+                                  "currency":  "INR",
+                                  "created_at":  "2026-11-30T18:17:20Z",
+                                  "canonical_url":  "https://www.adzuna.in/details/5983333533?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "6000805333",
+                                  "title":  "Clinical Data Analyst II",
+                                  "company":  "Labcorp",
+                                  "location":  "Bangalore, Karnataka",
+                                  "salary_min":  null,
+                                  "salary_max":  null,
+                                  "salary_is_predicted":  false,
+                                  "currency":  "INR",
+                                  "created_at":  "2026-12-12T12:46:18Z",
+                                  "canonical_url":  "https://www.adzuna.in/details/6000805333?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "5975254354",
+                                  "title":  "Blockchain Reference Data Analyst",
+                                  "company":  "Lukka",
+                                  "location":  "Bangalore, Karnataka",
+                                  "salary_min":  null,
+                                  "salary_max":  null,
+                                  "salary_is_predicted":  false,
+                                  "currency":  "INR",
+                                  "created_at":  "2026-11-22T22:25:15Z",
+                                  "canonical_url":  "https://www.adzuna.in/details/5975254354?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "5963084588",
+                                  "title":  "Senior Clinical Data Analyst",
+                                  "company":  "HyrHub",
+                                  "location":  "Bangalore, Karnataka",
+                                  "salary_min":  700000,
+                                  "salary_max":  1500000,
+                                  "salary_is_predicted":  false,
+                                  "currency":  "INR",
+                                  "created_at":  "2026-11-12T18:32:49Z",
+                                  "canonical_url":  "https://www.adzuna.in/details/5963084588?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "5964782207",
+                                  "title":  "Finance and Strategy Data Analyst",
+                                  "company":  "Stripe",
+                                  "location":  "Bangalore, Karnataka",
+                                  "salary_min":  null,
+                                  "salary_max":  null,
+                                  "salary_is_predicted":  false,
+                                  "currency":  "INR",
+                                  "created_at":  "2026-11-13T22:28:07Z",
+                                  "canonical_url":  "https://www.adzuna.in/details/5964782207?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "5963463980",
+                                  "title":  "Data Analyst -Technical Lead",
+                                  "company":  "RGBSI",
+                                  "location":  "Bangalore, Karnataka",
+                                  "salary_min":  null,
+                                  "salary_max":  null,
+                                  "salary_is_predicted":  false,
+                                  "currency":  "INR",
+                                  "created_at":  "2026-11-12T22:20:31Z",
+                                  "canonical_url":  "https://www.adzuna.in/details/5963463980?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "5988869388",
+                                  "title":  "BI/Data Analyst - Power Platform",
+                                  "company":  "Eurofins GSC IT DC",
+                                  "location":  "Bangalore, Karnataka",
+                                  "salary_min":  null,
+                                  "salary_max":  null,
+                                  "salary_is_predicted":  false,
+                                  "currency":  "INR",
+                                  "created_at":  "2026-12-04T07:24:41Z",
+                                  "canonical_url":  "https://www.adzuna.in/details/5988869388?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "5993508417",
+                                  "title":  "Data Analyst-IDI-CSR COE",
+                                  "company":  "Sattva Consulting",
+                                  "location":  "Bangalore, Karnataka",
+                                  "salary_min":  null,
+                                  "salary_max":  null,
+                                  "salary_is_predicted":  false,
+                                  "currency":  "INR",
+                                  "created_at":  "2026-12-07T22:08:56Z",
+                                  "canonical_url":  "https://www.adzuna.in/details/5993508417?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "5967974292",
+                                  "title":  "Business Analyst Data Analyst JobID JC0015828",
+                                  "company":  "WLEN WorldJobs LLP",
+                                  "location":  "Bangalore, Karnataka",
+                                  "salary_min":  600000,
+                                  "salary_max":  600000,
+                                  "salary_is_predicted":  false,
+                                  "currency":  "INR",
+                                  "created_at":  "2026-11-16T22:16:20Z",
+                                  "canonical_url":  "https://www.adzuna.in/details/5967974292?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "5996926719",
+                                  "title":  "Lead, Digital Governance and IT Data Analyst",
+                                  "company":  "Schneider Electric",
+                                  "location":  "Bangalore, Karnataka",
+                                  "salary_min":  null,
+                                  "salary_max":  null,
+                                  "salary_is_predicted":  false,
+                                  "currency":  "INR",
+                                  "created_at":  "2026-12-10T09:55:36Z",
+                                  "canonical_url":  "https://www.adzuna.in/details/5996926719?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "5993596793",
+                                  "title":  "Data Operation Analyst",
+                                  "company":  "Acme Services Private Limited",
+                                  "location":  "Richmond Town, Bangalore",
+                                  "salary_min":  1900000,
+                                  "salary_max":  2000000,
+                                  "salary_is_predicted":  false,
+                                  "currency":  "INR",
+                                  "created_at":  "2026-12-08T00:28:53Z",
+                                  "canonical_url":  "https://www.adzuna.in/details/5993596793?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "5972595057",
+                                  "title":  "Data Analyst and Auditor Support - Environment Health and Safety",
+                                  "company":  "3M",
+                                  "location":  "Bangalore, Karnataka",
+                                  "salary_min":  null,
+                                  "salary_max":  null,
+                                  "salary_is_predicted":  false,
+                                  "currency":  "INR",
+                                  "created_at":  "2026-11-20T12:35:39Z",
+                                  "canonical_url":  "https://www.adzuna.in/details/5972595057?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "5970562569",
+                                  "title":  "Data Science Analyst",
+                                  "company":  "eBay",
+                                  "location":  "Bangalore, Karnataka",
+                                  "salary_min":  null,
+                                  "salary_max":  null,
+                                  "salary_is_predicted":  false,
+                                  "currency":  "INR",
+                                  "created_at":  "2026-11-18T22:33:07Z",
+                                  "canonical_url":  "https://www.adzuna.in/details/5970562569?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "5987835937",
+                                  "title":  "Data Management Analyst",
+                                  "company":  "Weekday AI",
+                                  "location":  "Bangalore, Karnataka",
+                                  "salary_min":  null,
+                                  "salary_max":  null,
+                                  "salary_is_predicted":  false,
+                                  "currency":  "INR",
+                                  "created_at":  "2026-12-03T18:19:12Z",
+                                  "canonical_url":  "https://www.adzuna.in/details/5987835937?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "5986479610",
+                                  "title":  "Data Visualization - Analyst",
+                                  "company":  "JPMorganChase",
+                                  "location":  "Bangalore, Karnataka",
+                                  "salary_min":  null,
+                                  "salary_max":  null,
+                                  "salary_is_predicted":  false,
+                                  "currency":  "INR",
+                                  "created_at":  "2026-12-02T22:25:57Z",
+                                  "canonical_url":  "https://www.adzuna.in/details/5986479610?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "5989786317",
+                                  "title":  "Data Management Analyst",
+                                  "company":  "Weekday",
+                                  "location":  "Bangalore, Karnataka",
+                                  "salary_min":  null,
+                                  "salary_max":  null,
+                                  "salary_is_predicted":  false,
+                                  "currency":  "INR",
+                                  "created_at":  "2026-12-04T22:10:07Z",
+                                  "canonical_url":  "https://www.adzuna.in/details/5989786317?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "5993356835",
+                                  "title":  "Senior Data Analyst, Ingredients (6 Months Fixed Contract)",
+                                  "company":  "Euromonitor",
+                                  "location":  "Bangalore, Karnataka",
+                                  "salary_min":  null,
+                                  "salary_max":  null,
+                                  "salary_is_predicted":  false,
+                                  "currency":  "INR",
+                                  "created_at":  "2026-12-07T18:20:57Z",
+                                  "canonical_url":  "https://www.adzuna.in/details/5993356835?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "5996255177",
+                                  "title":  "Salesforce Data \u0026 Reporting Analyst",
+                                  "company":  "Cushman \u0026 Wakefield",
+                                  "location":  "Bangalore, Karnataka",
+                                  "salary_min":  null,
+                                  "salary_max":  null,
+                                  "salary_is_predicted":  false,
+                                  "currency":  "INR",
+                                  "created_at":  "2026-12-09T22:16:01Z",
+                                  "canonical_url":  "https://www.adzuna.in/details/5996255177?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "5988271203",
+                                  "title":  "Senior Data Governance Analyst",
+                                  "company":  "Finastra Technology",
+                                  "location":  "Bangalore, Karnataka",
+                                  "salary_min":  null,
+                                  "salary_max":  null,
+                                  "salary_is_predicted":  false,
+                                  "currency":  "INR",
+                                  "created_at":  "2026-12-03T22:12:52Z",
+                                  "canonical_url":  "https://www.adzuna.in/details/5988271203?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "5984919007",
+                                  "title":  "Product Development Data Analyst and Client Reporting Specialist, Assistant Vice President",
+                                  "company":  "State Street",
+                                  "location":  "Bangalore, Karnataka",
+                                  "salary_min":  null,
+                                  "salary_max":  null,
+                                  "salary_is_predicted":  false,
+                                  "currency":  "INR",
+                                  "created_at":  "2026-12-01T22:41:19Z",
+                                  "canonical_url":  "https://www.adzuna.in/details/5984919007?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "5985833675",
+                                  "title":  "Data Science Analyst - Cigna Healthcare",
+                                  "company":  "The Cigna Group",
+                                  "location":  "Bangalore, Karnataka",
+                                  "salary_min":  null,
+                                  "salary_max":  null,
+                                  "salary_is_predicted":  false,
+                                  "currency":  "INR",
+                                  "created_at":  "2026-12-02T12:45:09Z",
+                                  "canonical_url":  "https://www.adzuna.in/details/5985833675?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "5965395340",
+                                  "title":  "Sr. Data Research Analyst II",
+                                  "company":  "RELX INC",
+                                  "location":  "Bangalore, Karnataka",
+                                  "salary_min":  null,
+                                  "salary_max":  null,
+                                  "salary_is_predicted":  false,
+                                  "currency":  "INR",
+                                  "created_at":  "2026-11-14T12:32:14Z",
+                                  "canonical_url":  "https://www.adzuna.in/details/5965395340?utm_medium=api\u0026utm_source=56278892"
+                              },
+                              {
+                                  "posting_id":  "5978647204",
+                                  "title":  "Analyst - Data Engineer",
+                                  "company":  "AstraZeneca",
+                                  "location":  "Bangalore, Karnataka",
+                                  "salary_min":  null,
+                                  "salary_max":  null,
+                                  "salary_is_predicted":  false,
+                                  "currency":  "INR",
+                                  "created_at":  "2026-11-25T22:34:38Z",
+                                  "canonical_url":  "https://www.adzuna.in/details/5978647204?utm_medium=api\u0026utm_source=56278892"
+                              }
+                          ],
+    "markdown_report":  "# ScoutIQ Talent Market Intelligence Report: Data Analyst (Bangalore)\n\n**Status:** `completed` | **Overall Confidence:** `Medium` | **Hiring Outlook:** `Competitive`\n\n## Executive Summary\nThe Bangalore Data Analyst market exhibits competitive hiring demand across 49 sampled postings, led by top employers such as Eurofins GSC IT DC. Salary disclosures indicate a median compensation of INR 1,275,000 with an interquartile range between INR 1,100,000 and INR 1,562,500. Key technical skill requirements are dominated by Data Science, Data Analytics, and SQL.\n\n## Hiring Outlook\n- **Classification:** Competitive\n- **Reason:** Strong active demand (49 relevant postings sampled; 212 total reported) distributed across multiple employers (top-3 share 14.3%).\n- **Limitation:** Job postings measure employer hiring demand and do not directly measure candidate supply.\n\n## Key Market Metrics\n- **API-Reported Total Results:** 212\n- **Retrieved Postings:** 50\n- **Unique Postings:** 49\n- **Relevant Postings Analysed:** 49\n- **Published in Last 7 Days:** 17\n- **Median Annual Salary:** INR 1,275,000\n- **Middle 50% (IQR):** INR 1,100,000 - 1,562,500\n- **Salary Disclosure Rate:** 12.2% (6/49 postings; 6 employer-disclosed, 0 provider-estimated)\n\n## Key Insights\n1. **Salary Distribution \u0026 Disclosure** *(Confidence: Medium, Supporting Postings: 6)*\n   Salary disclosure rate is 12.2% (6 postings), with a median salary of INR 1,275,000, 25th percentile of INR 1,100,000, and 75th percentile of INR 1,562,500.\n   *Caveat:* Based on 6 disclosing postings out of 49 total sampled.\n2. **Employer Demand \u0026 Concentration** *(Confidence: High, Supporting Postings: 49)*\n   Hiring demand is competitive with 49 relevant unique postings sampled, led by Eurofins GSC IT DC (6.1% share), Smiths Detection (4.1%), Euromonitor (4.1%), and HyrHub (4.1%).\n   *Caveat:* Top 3 employers represent 14.3% share; market leadership is fragmented across multiple firms.\n3. **In-Demand Technical Skills** *(Confidence: High, Supporting Postings: 49)*\n   Top technical skills demanded include Data Science (12.2%), Data Analytics (10.2%), Analytics (8.2%), Artificial Intelligence (8.2%), and SQL (8.2%).\n   *Caveat:* Skill mentions reflect frequency across sampled postings.\n\n## Recommendations\n- **Suggested Job Title:** Data Analyst Talent Market Intelligence - Bangalore\n- **Recommended Salary Band:** INR 1,100,000 - 1,562,500 (Median: INR 1,275,000)\n- **Top Skills to Highlight:** Data Science, Data Analytics, Analytics, Artificial Intelligence, SQL, Business Analysis\n- **Rationale:** Candidates should target high-frequency technical proficiencies like Data Science, Data Analytics, and SQL while leveraging the transparent salary baseline (INR 1,100,000 to INR 1,562,500 IQR) during negotiations. Employers can capitalize on the fragmented market structure by highlighting competitive compensation packages beyond the 12.2% disclosure benchmark.\n\n## Top Requested Technical Skills\n- **Data Science:** 6 postings (12.2%)\n- **Data Analytics:** 5 postings (10.2%)\n- **Analytics:** 4 postings (8.2%)\n- **Artificial Intelligence:** 4 postings (8.2%)\n- **SQL:** 4 postings (8.2%)\n- **Business Analysis:** 3 postings (6.1%)\n- **Business Intelligence:** 3 postings (6.1%)\n- **Data Quality:** 3 postings (6.1%)\n- **Reporting:** 3 postings (6.1%)\n- **Clinical Data Analysis:** 2 postings (4.1%)\n\n## Top Hiring Employers\n- **Eurofins GSC IT DC:** 3 postings (6.1%)\n- **Smiths Detection:** 2 postings (4.1%)\n- **Euromonitor:** 2 postings (4.1%)\n- **HyrHub:** 2 postings (4.1%)\n- **India’s first online school:** 1 postings (2.0%)\n- **ascendion:** 1 postings (2.0%)\n- **Gururo:** 1 postings (2.0%)\n- **IBM:** 1 postings (2.0%)\n- **CertifyOS:** 1 postings (2.0%)\n- **Fam:** 1 postings (2.0%)\n\n## Run Notes, Assumptions \u0026 Limitations\n- **Thread ID:** `b1d2ba91-22c1-46a8-8bbd-89bc55065442`\n- **Search Attempts:** 1\n- **Confidence Reasoning:** Based on 49 relevant postings (12.2% salary disclosure); moderate sample size or partial compensation visibility.\n- **Assumptions:** Salary midpoints computed as (salary_min + salary_max) / 2 when both bounds are provided; otherwise single bound is used.\n- **Limitations:** Job postings measure employer hiring demand and do not directly measure candidate supply."
+}

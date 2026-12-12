@@ -1,0 +1,13 @@
+﻿{
+    "questions":  [
+                      "What specific engineering discipline are you looking for (e.g., Software, Mechanical, Civil, Electrical)?",
+                      "Which city or region in Texas would you like to focus on?",
+                      "What level of seniority are you targeting (e.g., Junior, Senior, Lead)?"
+                  ],
+    "clarification_triggered":  true,
+    "answers":  [
+                    "Backend Software Engineer",
+                    "Austin, TX",
+                    "Senior"
+                ]
+}
